@@ -105,6 +105,15 @@ The system is designed to support continuous machine condition monitoring and ea
 - To identify abnormal machine operating conditions using threshold-based monitoring.
 - To support predictive maintenance and reduce unexpected machine downtime.
 
+## Future Scope
+
+- Integration of a real-time IoT dashboard.
+- Mobile notifications for abnormal machine conditions.
+- Cloud-based sensor data storage.
+- Historical data analysis and visualization.
+- Machine learning-based predictive maintenance.
+- Multi-machine monitoring support.
+
 ### 🛠️ Languages and Tools
 
 <p align="left">

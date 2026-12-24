@@ -59,6 +59,23 @@ The proposed system follows this architecture:
 
 Sensor models and GPIO assignments will be documented after hardware selection.
 
+## Hardware Components
+
+| S.No. | Component | Purpose | Status |
+|---|---|---|---|
+| 1 | ESP32 Development Board | Main controller and data processing | Confirmed |
+| 2 | Vibration Sensor | Detect machine vibration | TBD |
+| 3 | Temperature Sensor | Measure machine temperature | TBD |
+| 4 | Power Supply | Provide power to the system | TBD |
+| 5 | Jumper Wires | Hardware connections | TBD |
+
+### Software Requirements
+
+- Arduino IDE (Planned)
+- Embedded C/C++ (Planned)
+- ESP32 Board Support Package
+- IoT Monitoring Platform (TBD)
+
 ### 🛠️ Languages and Tools
 
 <p align="left">

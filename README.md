@@ -96,6 +96,15 @@ The proposed IoT-based machine health monitoring system operates through the fol
 
 The system is designed to support continuous machine condition monitoring and early identification of abnormal operating conditions.
 
+## Project Objectives
+
+- To develop an IoT-based machine health monitoring system using ESP32.
+- To monitor industrial machine vibration and temperature.
+- To collect and process sensor data using a microcontroller.
+- To explore wireless data transmission using ESP32 Wi-Fi.
+- To identify abnormal machine operating conditions using threshold-based monitoring.
+- To support predictive maintenance and reduce unexpected machine downtime.
+
 ### 🛠️ Languages and Tools
 
 <p align="left">

@@ -1,163 +1,98 @@
-IoT-Based Industrial Machine Health Monitoring System
 
-Project Overview
+# IoT-Based Industrial Machine Health Monitoring System
 
-This project focuses on monitoring the health of industrial machines using IoT technology. It uses vibration and temperature sensing to observe machine operating conditions and identify abnormal behavior.
+<p align="center">
+  <b>ESP32 | Embedded Systems | IoT | Machine Condition Monitoring</b>
+</p>
 
-Objectives
+## 📌 Project Overview
 
-- Monitor machine vibration and temperature.
-- Collect real-time sensor data using an IoT microcontroller.
-- Identify abnormal operating conditions.
-- Support predictive maintenance and machine health monitoring.
+The IoT-Based Industrial Machine Health Monitoring System is an embedded systems project designed to monitor the health condition of industrial machines using temperature and vibration parameters.
 
-System Components
+The system uses an ESP32 microcontroller to acquire and process sensor data. The project explores IoT-based monitoring to help identify abnormal machine operating conditions and support preventive maintenance.
 
-- IoT Microcontroller
-- Vibration Sensor
-- Temperature Sensor
-- Power Supply
-- Connecting Wires
-- Monitoring Interface
+## 🎯 Project Objectives
 
-Exact hardware models and specifications will be added after verification.
+- Monitor industrial machine temperature.
+- Detect abnormal machine vibration.
+- Acquire sensor data using ESP32.
+- Explore wireless data communication using Wi-Fi.
+- Support early identification of abnormal machine conditions.
+- Reduce unexpected machine downtime through condition monitoring.
 
-Working Principle
+## ⚙️ Hardware Components
 
-1. Sensors collect vibration and temperature data from the machine.
-2. The microcontroller receives and processes sensor readings.
-3. Sensor readings are monitored to identify abnormal conditions.
-4. The system can provide alerts when abnormal operating conditions are detected.
+| Component | Purpose |
+|---|---|
+| ESP32 | Main microcontroller |
+| Temperature Sensor | Temperature monitoring |
+| Vibration Sensor | Vibration detection |
+| Power Supply | System power |
+| Jumper Wires | Hardware interfacing |
 
-Key Features
+Note: Exact sensor models and GPIO pin assignments will be added after verification.
 
-- Real-time machine condition monitoring
-- Vibration monitoring
-- Temperature monitoring
-- Abnormal condition detection
-- IoT-based monitoring approach
+## 🧠 System Architecture
 
-## System Architecture
+Machine → Temperature & Vibration Sensors → ESP32 → Data Processing → IoT Monitoring
 
-The proposed system follows this architecture:
+## 🔄 Working Principle
 
-1. Temperature and vibration sensors collect machine condition data.
+1. Sensors collect machine temperature and vibration data.
 2. ESP32 receives sensor readings.
 3. The microcontroller processes the collected data.
-4. Wi-Fi can transmit readings to a monitoring platform.
-5. A dashboard can display machine condition and abnormal readings.
+4. Sensor values can be evaluated against predefined thresholds.
+5. Wireless communication can transmit readings to an IoT platform.
+6. Monitoring data can be displayed through a dashboard.
 
-### Main Controller
+## 💻 Software Requirements
 
-- Microcontroller: ESP32
-- Communication: Wi-Fi (Planned)
-- Temperature Sensor: TBD
-- Vibration Sensor: TBD
-- Monitoring Platform: TBD
-
-### Hardware Connections
-
-Sensor models and GPIO assignments will be documented after hardware selection.
-
-## Hardware Components
-
-| S.No. | Component | Purpose | Status |
-|---|---|---|---|
-| 1 | ESP32 Development Board | Main controller and data processing | Confirmed |
-| 2 | Vibration Sensor | Detect machine vibration | TBD |
-| 3 | Temperature Sensor | Measure machine temperature | TBD |
-| 4 | Power Supply | Provide power to the system | TBD |
-| 5 | Jumper Wires | Hardware connections | TBD |
-
-### Software Requirements
-
-- Arduino IDE (Planned)
-- Embedded C/C++ (Planned)
+- Arduino IDE
+- Embedded C/C++
 - ESP32 Board Support Package
-- IoT Monitoring Platform (TBD)
+- IoT monitoring platform (to be documented)
 
-## Working Principle
+## 🛠️ Technologies Used
 
-The proposed IoT-based machine health monitoring system operates through the following steps:
+- ESP32
+- Embedded C/C++
+- Internet of Things (IoT)
+- Wi-Fi Communication
+- Sensor Interfacing
 
-1. **Data Collection:** Temperature and vibration sensors collect machine condition data.
+## 🏭 Applications
 
-2. **Data Acquisition:** ESP32 receives the sensor readings through its input interfaces.
-
-3. **Data Processing:** ESP32 processes the collected readings to evaluate machine conditions.
-
-4. **Condition Monitoring:** Sensor readings can be compared against predefined threshold values to identify abnormal conditions.
-
-5. **Wireless Communication:** ESP32 uses Wi-Fi to transmit monitoring data to an IoT platform.
-
-6. **Data Visualization:** The monitoring dashboard can display temperature and vibration readings for machine health observation.
-
-### Expected Outcome
-
-The system is designed to support continuous machine condition monitoring and early identification of abnormal operating conditions.
-
-## Project Objectives
-
-- To develop an IoT-based machine health monitoring system using ESP32.
-- To monitor industrial machine vibration and temperature.
-- To collect and process sensor data using a microcontroller.
-- To explore wireless data transmission using ESP32 Wi-Fi.
-- To identify abnormal machine operating conditions using threshold-based monitoring.
-- To support predictive maintenance and reduce unexpected machine downtime.
-
-## Future Scope
-
-- Integration of a real-time IoT dashboard.
-- Mobile notifications for abnormal machine conditions.
-- Cloud-based sensor data storage.
-- Historical data analysis and visualization.
-- Machine learning-based predictive maintenance.
-- Multi-machine monitoring support.
-
-## Project Development Status
-
-| Module | Status |
-|---|---|
-| ESP32 Controller Selection | Completed |
-| Temperature Sensor Selection | Pending |
-| Vibration Sensor Selection | Pending |
-| Hardware Connections | Pending |
-| Firmware Development | Pending |
-| Wi-Fi Communication | Planned |
-| IoT Dashboard | Planned |
-| System Testing | Pending |
-
-**Note:** Project implementation is currently in the planning and documentation stage.
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-  
-
-Applications
-
+- Industrial machine monitoring
+- Predictive maintenance systems
+- Manufacturing equipment monitoring
 - Industrial automation
-- Manufacturing plants
-- Machine maintenance
-- Equipment condition monitoring
+- Condition-based maintenance
 
-Project Information
+## 🚀 Future Scope
 
-Domain: Embedded Systems and Internet of Things (IoT)
+- Real-time IoT dashboard integration
+- Cloud-based data storage
+- Mobile alerts for abnormal conditions
+- Historical sensor data visualization
+- Machine learning-based predictive maintenance
+- Multi-machine monitoring
 
-Focus Areas: Sensor Interfacing, Microcontrollers, Real-Time Data Acquisition and Hardware Integration.
+## 📊 Project Status
 
-Author
+Physical project prototype developed.
 
-Nitesh Saini
+Detailed sensor specifications, firmware, circuit documentation and test results can be added as supporting project files.
 
-B.Tech Electronics and Communication Engineering (2027)
+## 👨‍💻 Author
+
+**Nitesh Saini**
+
+B.Tech Electronics & Communication Engineering (2027)
+
+Interested in Embedded Systems, IoT and Core Electronics.
+
+GitHub: https://github.com/niteshsaini37
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository.

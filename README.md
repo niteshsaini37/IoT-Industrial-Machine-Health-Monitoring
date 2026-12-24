@@ -37,6 +37,42 @@ Key Features
 - Abnormal condition detection
 - IoT-based monitoring approach
 
+## System Architecture
+
+The proposed system follows this architecture:
+
+1. Temperature and vibration sensors collect machine condition data.
+2. ESP32 receives sensor readings.
+3. The microcontroller processes the collected data.
+4. Wi-Fi can transmit readings to a monitoring platform.
+5. A dashboard can display machine condition and abnormal readings.
+
+### Main Controller
+
+- Microcontroller: ESP32
+- Communication: Wi-Fi (Planned)
+- Temperature Sensor: TBD
+- Vibration Sensor: TBD
+- Monitoring Platform: TBD
+
+### Hardware Connections
+
+Sensor models and GPIO assignments will be documented after hardware selection.
+
+### 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+  
+
 Applications
 
 - Industrial automation

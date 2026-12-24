@@ -1,98 +1,121 @@
 
+
 # IoT-Based Industrial Machine Health Monitoring System
 
 <p align="center">
-  <b>ESP32 | Embedded Systems | IoT | Machine Condition Monitoring</b>
+  <b>ESP32 | Embedded Systems | IoT | Industrial Automation</b>
 </p>
 
-## 📌 Project Overview
+## 1. Project Overview
 
-The IoT-Based Industrial Machine Health Monitoring System is an embedded systems project designed to monitor the health condition of industrial machines using temperature and vibration parameters.
+The IoT-Based Industrial Machine Health Monitoring System is an embedded systems project developed to monitor industrial machine health using temperature and vibration parameters.
 
-The system uses an ESP32 microcontroller to acquire and process sensor data. The project explores IoT-based monitoring to help identify abnormal machine operating conditions and support preventive maintenance.
+The system uses an ESP32 microcontroller for sensor data acquisition and processing. It demonstrates an IoT-based approach to machine condition monitoring and supports early identification of abnormal operating conditions.
 
-## 🎯 Project Objectives
+## 2. Project Objectives
 
 - Monitor industrial machine temperature.
-- Detect abnormal machine vibration.
+- Detect machine vibration.
 - Acquire sensor data using ESP32.
-- Explore wireless data communication using Wi-Fi.
-- Support early identification of abnormal machine conditions.
-- Reduce unexpected machine downtime through condition monitoring.
+- Process sensor readings.
+- Explore wireless monitoring through Wi-Fi.
+- Support preventive maintenance.
 
-## ⚙️ Hardware Components
+## 3. Hardware Components
 
-| Component | Purpose |
+| Component | Function |
 |---|---|
-| ESP32 | Main microcontroller |
-| Temperature Sensor | Temperature monitoring |
+| ESP32 | Main controller |
+| Temperature Sensor | Temperature measurement |
 | Vibration Sensor | Vibration detection |
 | Power Supply | System power |
 | Jumper Wires | Hardware interfacing |
 
-Note: Exact sensor models and GPIO pin assignments will be added after verification.
+Note: Exact sensor models and pin configurations are to be verified.
 
-## 🧠 System Architecture
+## 4. System Architecture
 
-Machine → Temperature & Vibration Sensors → ESP32 → Data Processing → IoT Monitoring
+Industrial Machine
+       ↓
+Temperature & Vibration Sensors
+       ↓
+ESP32 Microcontroller
+       ↓
+Data Acquisition & Processing
+       ↓
+Wireless Communication
+       ↓
+IoT Monitoring Platform
 
-## 🔄 Working Principle
+## 5. Working Principle
 
-1. Sensors collect machine temperature and vibration data.
+1. Sensors collect machine condition data.
 2. ESP32 receives sensor readings.
-3. The microcontroller processes the collected data.
+3. The controller processes the readings.
 4. Sensor values can be evaluated against predefined thresholds.
-5. Wireless communication can transmit readings to an IoT platform.
-6. Monitoring data can be displayed through a dashboard.
+5. Monitoring data can be transmitted through Wi-Fi.
+6. Machine condition information can be displayed on a dashboard.
 
-## 💻 Software Requirements
+## 6. Software and Technologies
 
-- Arduino IDE
-- Embedded C/C++
-- ESP32 Board Support Package
-- IoT monitoring platform (to be documented)
+- Microcontroller: ESP32
+- Programming: Embedded C/C++
+- Development Environment: Arduino IDE
+- Communication: Wi-Fi
+- Technology: Internet of Things (IoT)
 
-## 🛠️ Technologies Used
+## 7. Applications
 
-- ESP32
-- Embedded C/C++
-- Internet of Things (IoT)
-- Wi-Fi Communication
-- Sensor Interfacing
-
-## 🏭 Applications
-
-- Industrial machine monitoring
-- Predictive maintenance systems
-- Manufacturing equipment monitoring
 - Industrial automation
-- Condition-based maintenance
+- Manufacturing equipment monitoring
+- Machine condition monitoring
+- Preventive maintenance
+- Industrial equipment diagnostics
 
-## 🚀 Future Scope
+## 8. Future Scope
 
-- Real-time IoT dashboard integration
-- Cloud-based data storage
-- Mobile alerts for abnormal conditions
-- Historical sensor data visualization
-- Machine learning-based predictive maintenance
-- Multi-machine monitoring
+- Real-time IoT dashboard.
+- Cloud-based data storage.
+- Mobile notifications.
+- Historical data analysis.
+- Machine learning-based predictive maintenance.
+- Multi-machine monitoring.
 
-## 📊 Project Status
+## 9. Repository Structure
 
-Physical project prototype developed.
+```text
+IoT-Industrial-Machine-Health-Monitoring/
+│
+├── README.md
+├── hardware/
+│   └── connections.md
+├── firmware/
+│   └── README.md
+├── images/
+│   └── README.md
+└── docs/
+    └── working-principle.md
+```
 
-Detailed sensor specifications, firmware, circuit documentation and test results can be added as supporting project files.
+## 10. Project Documentation
 
-## 👨‍💻 Author
+- Hardware connections: `hardware/connections.md`
+- Firmware information: `firmware/README.md`
+- Project images: `images/`
+- Working principle: `docs/working-principle.md`
+
+## 11. Author
 
 **Nitesh Saini**
 
-B.Tech Electronics & Communication Engineering (2027)
-
-Interested in Embedded Systems, IoT and Core Electronics.
+B.Tech Electronics and Communication Engineering (2027)
 
 GitHub: https://github.com/niteshsaini37
 
+LinkedIn: https://www.linkedin.com/in/nitesh-saini-0aab1428a/
+
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository.
+<p align="center">
+  <b>Learning | Building | Engineering 🚀</b>
+</p>

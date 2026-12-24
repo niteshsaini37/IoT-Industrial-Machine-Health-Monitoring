@@ -114,6 +114,21 @@ The system is designed to support continuous machine condition monitoring and ea
 - Machine learning-based predictive maintenance.
 - Multi-machine monitoring support.
 
+## Project Development Status
+
+| Module | Status |
+|---|---|
+| ESP32 Controller Selection | Completed |
+| Temperature Sensor Selection | Pending |
+| Vibration Sensor Selection | Pending |
+| Hardware Connections | Pending |
+| Firmware Development | Pending |
+| Wi-Fi Communication | Planned |
+| IoT Dashboard | Planned |
+| System Testing | Pending |
+
+**Note:** Project implementation is currently in the planning and documentation stage.
+
 ### 🛠️ Languages and Tools
 
 <p align="left">

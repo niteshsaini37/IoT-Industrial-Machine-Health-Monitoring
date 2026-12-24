@@ -76,6 +76,26 @@ Sensor models and GPIO assignments will be documented after hardware selection.
 - ESP32 Board Support Package
 - IoT Monitoring Platform (TBD)
 
+## Working Principle
+
+The proposed IoT-based machine health monitoring system operates through the following steps:
+
+1. **Data Collection:** Temperature and vibration sensors collect machine condition data.
+
+2. **Data Acquisition:** ESP32 receives the sensor readings through its input interfaces.
+
+3. **Data Processing:** ESP32 processes the collected readings to evaluate machine conditions.
+
+4. **Condition Monitoring:** Sensor readings can be compared against predefined threshold values to identify abnormal conditions.
+
+5. **Wireless Communication:** ESP32 uses Wi-Fi to transmit monitoring data to an IoT platform.
+
+6. **Data Visualization:** The monitoring dashboard can display temperature and vibration readings for machine health observation.
+
+### Expected Outcome
+
+The system is designed to support continuous machine condition monitoring and early identification of abnormal operating conditions.
+
 ### 🛠️ Languages and Tools
 
 <p align="left">
